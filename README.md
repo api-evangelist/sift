@@ -177,6 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://sift.com/resources/onepagers/signup-protection-solution-brief/)
 - [Support](http://support.sift.com)
 - [Blog](https://sift.com/blog)
+- [Terms of service](https://community.sift.com/site/terms)
 - [Privacy policy](https://sift.com/blog/privacy-rights-api/)
 - [GitHub](https://github.com/SiftScience)
 - [Status](https://status.sift.com/?_gl=1*1i2xc1z*_gcl_au*MTU1MjA1MDc5Ny4xNzI5MDEwMTg3*_ga*NDU5MTA0MjYwLjE3MjkwMTAxODc.*_ga_R8SV2EK5NZ*MTczMjkxMjI5Ny44NS4xLjE3MzI5MTI3OTguNTkuMC4w)
