@@ -98,6 +98,32 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sift Agentic Access](https://apis.io/agentic-access/sift/sift-agentic-access/)
 
+#### JSON Schema (15)
+
+The data models the API reads and writes.
+
+- [DecisionApplyResponse](https://apis.io/schemas/sift/sift-decision-apply-response/)
+- [DecisionList](https://apis.io/schemas/sift/sift-decision-list/)
+- [DecisionRequest](https://apis.io/schemas/sift/sift-decision-request/)
+- [DecisionStatus](https://apis.io/schemas/sift/sift-decision-status/)
+- [Event](https://apis.io/schemas/sift/sift-event/)
+- [EventResponse](https://apis.io/schemas/sift/sift-event-response/)
+- [Label](https://apis.io/schemas/sift/sift-label/)
+- [PspMerchant](https://apis.io/schemas/sift/sift-psp-merchant/)
+- [PspMerchantList](https://apis.io/schemas/sift/sift-psp-merchant-list/)
+- [ScoreResponse](https://apis.io/schemas/sift/sift-score-response/)
+- [VerificationCheckRequest](https://apis.io/schemas/sift/sift-verification-check-request/)
+- [VerificationResendRequest](https://apis.io/schemas/sift/sift-verification-resend-request/)
+- [VerificationResponse](https://apis.io/schemas/sift/sift-verification-response/)
+- [VerificationSendRequest](https://apis.io/schemas/sift/sift-verification-send-request/)
+- [WorkflowRun](https://apis.io/schemas/sift/sift-workflow-run/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sift Context](https://apis.io/jsonld/sift/sift-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -110,6 +136,12 @@ Postman and Open Collection request collections.
 - [Sift Decisions Score API](https://apis.io/collections/sift/open-sift-score-api/)
 - [Sift Decisions Verification API](https://apis.io/collections/sift/open-sift-verification-api/)
 - [Sift Decisions Workflows API](https://apis.io/collections/sift/open-sift-workflows-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sift API Rules](https://apis.io/rules/sift/sift-rules/)
 
 #### Security (2)
 
@@ -142,23 +174,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://sift.com)
 - [Documentation](https://developers.sift.com/docs)
+- [Sign up](https://sift.com/resources/onepagers/signup-protection-solution-brief/)
+- [Support](http://support.sift.com)
 - [Blog](https://sift.com/blog)
+- [Privacy policy](https://sift.com/blog/privacy-rights-api/)
 - [GitHub](https://github.com/SiftScience)
+- [Status](https://status.sift.com/?_gl=1*1i2xc1z*_gcl_au*MTU1MjA1MDc5Ny4xNzI5MDEwMTg3*_ga*NDU5MTA0MjYwLjE3MjkwMTAxODc.*_ga_R8SV2EK5NZ*MTczMjkxMjI5Ny44NS4xLjE3MzI5MTI3OTguNTkuMC4w)
 
 ## API Evangelist rating
 
-**Kin Score 26.7** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 29.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 51.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 75.0 |
+| Contract quality | 56.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 28.8** — agent-ready
+**Agent readiness 35.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,8 +204,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -183,8 +219,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.0** — Payments
+**Regulatory alignment 5.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sift/](https://apis.io/providers/sift/).
 
